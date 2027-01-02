@@ -194,6 +194,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*The Sims 4 · Updated 2027-01-01 · Shared under the MIT License*
+*The Sims 4 · Updated 2027-01-02 · Shared under the MIT License*
 
-<!-- rev 2027-01-01 -->
+<!-- rev 2027-01-02 -->
